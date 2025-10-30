@@ -1,0 +1,18 @@
+# Ignore dataset and other large data files
+*.csv
+*.xlsx
+*.zip
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
